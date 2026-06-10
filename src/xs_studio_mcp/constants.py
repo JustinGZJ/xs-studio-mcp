@@ -1,0 +1,25 @@
+from pathlib import Path
+
+SERVER_NAME = "XS Studio MCP Server"
+
+PROJECT_STATUS_URI = "codesys://project/status"
+PROJECT_STRUCTURE_TEMPLATE = "codesys://project/{+project_path}/structure"
+POU_CODE_TEMPLATE = "codesys://project/{+project_path}/pou/{+pou_path}/code"
+
+PROJECT_STRUCTURE_START_MARKER = "--- PROJECT STRUCTURE START ---"
+PROJECT_STRUCTURE_END_MARKER = "--- PROJECT STRUCTURE END ---"
+POU_DECLARATION_START_MARKER = "### POU DECLARATION START ###"
+POU_DECLARATION_END_MARKER = "### POU DECLARATION END ###"
+POU_IMPLEMENTATION_START_MARKER = "### POU IMPLEMENTATION START ###"
+POU_IMPLEMENTATION_END_MARKER = "### POU IMPLEMENTATION END ###"
+BUILD_MESSAGES_START_MARKER = "--- BUILD MESSAGES START ---"
+BUILD_MESSAGES_END_MARKER = "--- BUILD MESSAGES END ---"
+SCRIPT_SUCCESS_MARKER = "SCRIPT_SUCCESS"
+SCRIPT_ERROR_MARKER = "SCRIPT_ERROR"
+
+DEFAULT_CODESYS_PATH = Path(r"D:\Program Files\XS Studio\CODESYS\Common\XS Studio.exe")
+DEFAULT_PROFILE_FILE = Path(r"D:\Program Files\XS Studio\CODESYS\Profiles\XS Studio V2.3.2.profile.xml")
+DEFAULT_TEMPLATE_PATH = Path(r"C:\Users\zhouweihai\Desktop\未命名2\未命名2.project")
+DEFAULT_STANDARD_TEMPLATE_PATH = Path(r"D:\Program Files\XS Studio\CODESYS\Templates\Standard.project")
+
+PROFILE_FILE_GLOB = "XS Studio V*.profile*"

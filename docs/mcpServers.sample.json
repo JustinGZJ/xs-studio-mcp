@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "xs_studio_local": {
+      "command": "D:\\Projects\\XS-MCP\\.venv\\Scripts\\xs-studio-mcp-tool.exe",
+      "args": [
+        "--codesys-path",
+        "D:\\Program Files\\XS Studio\\CODESYS\\Common\\XS Studio.exe",
+        "--codesys-profile",
+        "XS Studio V2.3.2",
+        "--workspace",
+        "D:\\Projects\\XS-MCP",
+        "--template-path",
+        "C:\\Users\\zhouweihai\\Desktop\\未命名2\\未命名2.project"
+      ]
+    }
+  }
+}

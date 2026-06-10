@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.workbuddy/
+.reference-codesys-mcp/
+%ProgramData%/
+tmp_vendor_test/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.opt
+*.projectupgradebak
+*.zip

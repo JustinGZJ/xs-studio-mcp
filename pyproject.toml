@@ -1,0 +1,28 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "xs-studio-mcp"
+version = "0.1.0"
+description = "MCP server for XS Studio / CODESYS scripting automation."
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+authors = [
+  { name = "OpenAI Codex" }
+]
+dependencies = [
+  "mcp>=1.27.2,<2",
+  "pydantic>=2.13.4,<3",
+]
+
+[project.scripts]
+xs-studio-mcp-tool = "xs_studio_mcp.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/xs_studio_mcp"]
+
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = ["tests"]
+
